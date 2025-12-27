@@ -7,7 +7,7 @@ if _k ~= "bananacrack" then
 	_l:Kick("Hardware ID mismatch (Error Code: 267)")
 	return
 end
-local R = "RAW_URL_HERE"
+local R = ""
 if R and R ~= "" then
 	local ok, src = pcall(game.HttpGet, game, R)
 	if not ok then
