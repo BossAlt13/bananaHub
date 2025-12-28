@@ -4,7 +4,7 @@ local _u = game:GetService("UserInputService")
 local _l = _p.LocalPlayer
 local _k = getgenv().Key
 if _k ~= "bananacrack" then
-	_l:Kick("Hardware ID mismatch")
+	_l:Kick(" Hardware ID mismatch ")
 	return
 end
 
